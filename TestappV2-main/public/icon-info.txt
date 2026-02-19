@@ -1,0 +1,17 @@
+PWA ICON PLACEHOLDER FILES
+
+You need to create two icon files:
+1. icon-192x192.png (192x192 pixels)
+2. icon-512x512.png (512x512 pixels)
+
+These should be your app logo/icon.
+
+For now, I'll create simple placeholder SVGs that you can replace later.
+You can use tools like:
+- Canva (free)
+- Figma (free)
+- Photopea (free online Photoshop)
+- Or use an AI image generator
+
+Suggested icon: A house with a star, or a pumpkin/Christmas tree emoji style icon
+Colors: Orange (#f97316) for Halloween, or your app's theme color
